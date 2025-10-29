@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fast & Furious 5 | Movie Info</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet" />
+
+  <!-- Internal CSS -->
+  <style>
+    body {
+      font-family: 'Orbitron', sans-serif;
+      background-color: #0d1117;
+      color: #ffffff;
+    }
+
+    .navbar {
+      background-color: #111827;
+    }
+
+    .navbar-brand {
+      color: #00ffcc;
+      font-weight: bold;
+    }
+
+    .navbar-brand:hover {
+      color: #00e6b8;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+      background: url('https://images.unsplash.com/photo-1615744740409-89b8bc734c44?auto=format&fit=crop&w=1500&q=80') no-repeat center center;
+      background-size: cover;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      text-shadow: 2px 2px 5px #000;
+    }
+
+    .card {
+      background-color: #1c1f26;
+      border: none;
+      box-shadow: 0 4px 15px rgba(0, 255, 204, 0.2);
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+    }
+
+    .movie-poster {
+      border-radius: 10px;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .info-title {
+      color: #00ffcc;
+      font-weight: 600;
+    }
+
+    .btn-trailer {
+      background-color: #00ffcc;
+      color: #000;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    .btn-trailer:hover {
+      background-color: #00ccb3;
+      color: #fff;
+    }
+
+    .turquoise-text {
+      color: #40E0D0;
+    }
+
+    footer {
+      background-color: #111827;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#">Fast & Furious 5</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Fast & Furious 5</h1>
+    <p class="lead">"Feel the speed. Live the adrenaline."</p>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container mt-5">
+    <div class="row g-4">
+      <!-- Movie Poster -->
+      <div class="col-md-5">
+        <img src="Image/a1.jpg" alt="Fast Five Poster" class="movie-poster w-100">
+      </div>
+
+      <!-- Movie Info -->
+      <div class="col-md-7">
+        <div class="card p-4 h-100">
+          <div class="turquoise-text">
+          <h3 class="info-title">Synopsis</h3>
+          <p class="synopsis-text">
+            Dominic Toretto and his crew find themselves on the wrong side of the law again, trying to pull off one final heist in Rio de Janeiro. But a relentless federal agent is hot on their trail.
+          </p>
+
+          <div class="turquoise-text">
+            <h3 class="info-title">Release Date</h3>
+            <p>April 29, 2011</p>
+
+            <h3 class="info-title">Show Time</h3>
+            <p>Daily: 2:00 PM | 5:30 PM | 9:00 PM</p>
+
+            <h3 class="info-title">Cast</h3>
+            <ul>
+              <li>Vin Diesel as Dominic Toretto</li>
+              <li>Paul Walker as Brian O'Conner</li>
+              <li>Dwayne Johnson as Luke Hobbs</li>
+              <li>Jordana Brewster as Mia Toretto</li>
+              <li>Tyrese Gibson as Roman Pearce</li>
+            </ul>
+          </div>
+
+          <div class="turquoise-text">
+          <h3 class="info-title">More Info</h3>
+          <p>Directed by Justin Lin, this installment turns up the action, blending high-stakes heists with jaw-dropping car stunts and family loyalty.</p>
+
+          <a href="https://youtu.be/mw2AqdB5EVA?si=gmRCz2ho_4qOjGlQ" target="_blank" class="btn btn-trailer mt-3">🎬 Watch Official Trailer</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Fast & Furious Fan Page | Built with ❤️ using HTML, CSS & Bootstrap
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
